@@ -105,7 +105,7 @@ const SafeChartRenderer: React.FC<{ data: ChartData }> = ({ data }) => {
     const errorMessage =
       error instanceof Error ? error.message : "An unknown error occurred";
     return (
-      <div className="text-red-500">Error rendering chart: {errorMessage}</div>
+      <div className="text-destructive">Error rendering chart: {errorMessage}</div>
     );
   }
 };
@@ -134,7 +134,7 @@ const MessageComponent: React.FC<MessageComponentProps> = ({ message }) => {
         >
           {message.content === "thinking" ? (
             <div className="flex items-center">
-              <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-gray-900 mr-2" />
+              <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-primary mr-2" />
               {message.hasToolUse ? (
                 <div className="flex flex-col gap-2">
                   <Badge variant="secondary" className="inline-flex">
